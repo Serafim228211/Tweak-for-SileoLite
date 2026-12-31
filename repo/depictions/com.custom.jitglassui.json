@@ -1,0 +1,57 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#0A84FF",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "JIT Glass UI",
+          "useBoldColor": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Floating glass JIT menu over apps with UTF-8 RU/EN UI, full app list, minimize-to-circle button and macOS spring open animation for iOS 27.0-27.2.1.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information",
+          "useBoldColor": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "2.0.2"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Author",
+          "text": "Custom"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Section",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architecture",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Depends",
+          "text": "firmware (>= 27.0)"
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}

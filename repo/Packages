@@ -1,0 +1,16 @@
+Package: com.custom.jitglassui
+Version: 2.0.2
+Architecture: iphoneos-arm64
+Name: JIT Glass UI
+Author: Custom
+Maintainer: Custom
+Description: Floating glass JIT menu over apps with UTF-8 RU/EN UI, full app list, minimize-to-circle button and macOS spring open animation for iOS 27.0-27.2.1.
+Section: Tweaks
+Depends: firmware (>= 27.0)
+Filename: debs/JITGlassUI-2.0.2.deb
+Size: 71872
+MD5sum: c53e802dbe417f9ef8ab26e0d7de0686
+SHA1: 041f391968b78b166817a1e2ada838aa5672a765
+SHA256: 487995bb665d0fa39a7436b8eb47dc6bd69da0455ba976627d66acdf8bd907a8
+Icon: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/CydiaIcon.png
+SileoDepiction: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/depictions/com.custom.jitglassui.json

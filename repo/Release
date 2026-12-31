@@ -1,0 +1,17 @@
+Origin: Tweak for SileoLite
+Label: Tweak for SileoLite
+Suite: stable
+Version: 1.0
+Codename: ios
+Date: Thu, 31 Dec 2026 15:52:12 GMT
+Architectures: iphoneos-arm64 all
+Components: main
+Description: Custom tweaks repository for Sileo-lite (iOS 27.0-27.2.1)
+MD5Sum:
+ af8d8bb757855d83cba055642e0bcb00 731 Packages
+ 8c0f113fb9ce2b86d1c9e66047d551f4 499 Packages.gz
+ 166ee338478be7d0f3ecd5d2e408ad6f 559 Packages.bz2
+SHA256:
+ a42b384507cfebf2e52d6b6b47c4c170c387126fd5f1182d63777dd98fc949b7 731 Packages
+ 534e3f319549666c79011f8fe584648a64254298fb3f8213a65ca592b84156d8 499 Packages.gz
+ 7aa65dfa13f8d1b7d629af3a0557cc8ee2f23db1ebd488e476a911763d4e5c30 559 Packages.bz2
