@@ -1,0 +1,14 @@
+{
+"github_username": "Serafim228211",
+"github_repo": "Tweak-for-SileoLite",
+"repo_subdir": "repo",
+"origin": "Tweak for SileoLite",
+"label": "Tweak for SileoLite",
+"description": "Custom tweaks repository for Sileo-lite (iOS 27.0-27.2.1)",
+"suite": "stable",
+"version": "1.0",
+"codename": "ios",
+"architectures": "iphoneos-arm64 all",
+"components": "main",
+"tint_color": "#0A84FF"
+}
