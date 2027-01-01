@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Floating glass JIT menu over apps with UTF-8 RU/EN UI, full app list, minimize-to-circle button and macOS spring open animation for iOS 27.0-27.2.1.",
+          "markdown": "Stable glass JIT overlay on 2.0.3 engine with draggable window and edge-snapping circle, live prefs, active app badges and Bundle ID copy for iOS 27.0-27.2.1.",
           "useSpacing": true
         },
         {
@@ -28,7 +28,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.0.2"
+          "text": "2.1.0"
         },
         {
           "class": "DepictionTableTextView",
