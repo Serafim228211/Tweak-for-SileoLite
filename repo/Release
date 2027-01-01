@@ -3,15 +3,15 @@ Label: Tweak for SileoLite
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Fri, 01 Jan 2027 10:32:54 GMT
+Date: Fri, 01 Jan 2027 10:33:06 GMT
 Architectures: iphoneos-arm64 all
 Components: main
 Description: Custom tweaks repository for Sileo-lite (iOS 27.0-27.2.1)
 MD5Sum:
- b6b6fc07abbb4ec099b9fd4dfb1a6b2a 1497 Packages
- dc3709a2298dd57f2c596abd07c17615 683 Packages.gz
- 41c95b6185f10ac0a21ccb16842745ba 818 Packages.bz2
+ 7711f9e11f7891ba281534ee2346a0cb 755 Packages
+ f5e79b575e69edb38bf21cd1df4e2763 508 Packages.gz
+ 1cc538cdd8eb1779789e5099f99c639d 559 Packages.bz2
 SHA256:
- b7713f9c7304fe9aeaa1a16e5499c5efaf63666a350f78e4ccbc51f24c283564 1497 Packages
- a6f64c4bf3d21ef5c8bf0642e64c7be0ad1fe580f5c9b69a7afdd0e3540b05ae 683 Packages.gz
- 8938624e9b1eb5da7721b6447d0d27b3fb597fbc57260aeb5eacc49571a5fdc5 818 Packages.bz2
+ 42f4ec2d960b6e5ba952048a7eb2af6991bbaeb45ee2fcc961de2ffa8ee6af85 755 Packages
+ e99fc6ea5b851bd05a74b0405ddab7a187170b5a9f60f54f324bef945cabfed6 508 Packages.gz
+ 3201c00f305a3995f525652fa336b636df3e2119bfa218bcd9f47b34ed03db3c 559 Packages.bz2

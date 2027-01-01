@@ -1,21 +1,4 @@
 Package: com.custom.jitglassui
-Version: 2.1.0
-Architecture: iphoneos-arm64
-Name: JIT Glass UI
-Author: Custom
-Maintainer: Custom
-Description: Stable glass JIT overlay on 2.0.3 engine with draggable window and edge-snapping circle, live prefs, active app badges and Bundle ID copy for iOS 27.0-27.2.1.
-Section: Tweaks
-Depends: firmware (>= 27.0)
-Filename: debs/JITGlassUI-2.1.0.deb
-Size: 92352
-MD5sum: d101c89e5bac3b88448d1cb18438b3fe
-SHA1: 4eba3ba3848ebdb9c803047f67ecc9c4480cc9b8
-SHA256: 477a89432ec9125a6bd5b1827a743e661d07df33979a8aec5dc09b3848d831a7
-Icon: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/CydiaIcon.png
-SileoDepiction: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/depictions/com.custom.jitglassui.json
-
-Package: com.custom.jitglassui
 Version: 2.2.2
 Architecture: iphoneos-arm64
 Name: JIT Glass UI
