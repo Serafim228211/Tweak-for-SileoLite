@@ -14,3 +14,20 @@ SHA1: 4eba3ba3848ebdb9c803047f67ecc9c4480cc9b8
 SHA256: 477a89432ec9125a6bd5b1827a743e661d07df33979a8aec5dc09b3848d831a7
 Icon: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/CydiaIcon.png
 SileoDepiction: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/depictions/com.custom.jitglassui.json
+
+Package: com.custom.jitglassui
+Version: 2.2.2
+Architecture: iphoneos-arm64
+Name: JIT Glass UI
+Author: Custom
+Maintainer: Custom
+Description: Background-safe glass app launcher overlay on 2.0.3 engine with native SpringBoard swipe positioning (window & circle) and direct one-tap app launching for iOS 27.0-27.2.1.
+Section: Tweaks
+Depends: firmware (>= 27.0)
+Filename: debs/JITGlassUI-2.2.2.deb
+Size: 92352
+MD5sum: 109c930efae3387c7d8f460f2087d875
+SHA1: c3b088559fc3be758ddedfaccf559e15f50638f9
+SHA256: ef045e3bf9bfed3bef972aa41dd0f48a017676b6cab67c83b7891a8e0f817554
+Icon: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/CydiaIcon.png
+SileoDepiction: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/depictions/com.custom.jitglassui.json

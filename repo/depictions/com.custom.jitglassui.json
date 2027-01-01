@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Stable glass JIT overlay on 2.0.3 engine with draggable window and edge-snapping circle, live prefs, active app badges and Bundle ID copy for iOS 27.0-27.2.1.",
+          "markdown": "Background-safe glass app launcher overlay on 2.0.3 engine with native SpringBoard swipe positioning (window & circle) and direct one-tap app launching for iOS 27.0-27.2.1.",
           "useSpacing": true
         },
         {
@@ -28,7 +28,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.1.0"
+          "text": "2.2.2"
         },
         {
           "class": "DepictionTableTextView",
