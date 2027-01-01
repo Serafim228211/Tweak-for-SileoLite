@@ -1,0 +1,16 @@
+Package: com.custom.jitglassui
+Version: 2.3.0
+Architecture: iphoneos-arm64
+Name: JIT Glass UI
+Author: Custom
+Maintainer: Custom
+Description: Glass app launcher overlay with real app icons (ISIcon), full-screen placement grids for both window and circle, independent X/Y swipes, and direct one-tap app launch for iOS 27.0-27.2.1.
+Section: Tweaks
+Depends: firmware (>= 27.0)
+Filename: debs/JITGlassUI-2.3.0.deb
+Size: 112832
+MD5sum: 22a4d0117456ce06a75da12534817c79
+SHA1: ac3c4364ab1064807c309b36959f03002d4de50f
+SHA256: 1c0619b6576c3920af581a54a8c967bc405fc1c0c3ad62cbfa6f1fc0103f14e5
+Icon: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/CydiaIcon.png
+SileoDepiction: https://Serafim228211.github.io/Tweak-for-SileoLite/repo/depictions/com.custom.jitglassui.json

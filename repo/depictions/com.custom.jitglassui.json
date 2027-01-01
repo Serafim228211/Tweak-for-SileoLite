@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Background-safe glass app launcher overlay on 2.0.3 engine with native SpringBoard swipe positioning (window & circle) and direct one-tap app launching for iOS 27.0-27.2.1.",
+          "markdown": "Glass app launcher overlay with real app icons (ISIcon), full-screen placement grids for both window and circle, independent X/Y swipes, and direct one-tap app launch for iOS 27.0-27.2.1.",
           "useSpacing": true
         },
         {
@@ -28,7 +28,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.2.2"
+          "text": "2.3.0"
         },
         {
           "class": "DepictionTableTextView",
